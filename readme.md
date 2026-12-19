@@ -1,5 +1,3 @@
-&lt;div align=&quot;center&quot;&gt;
-
 # 💧 Water Jug AI Solver
 
 **State-Space Search Benchmark & Interactive Fluid-Physics Visualizer**
@@ -11,8 +9,6 @@
 [](#project-architecture)
 
 An end-to-end **Artificial Intelligence** solver for the classic **Water Jug Problem**, implementing **5 search algorithms from scratch** (`BFS`, `DFS`, `IDS`, `UCS`, `A*`), verifying **heuristic admissibility & consistency**, benchmarking performance across **10 test instances**, and visualizing every step in an **interactive animated web GUI** powered by real-time shallow-water physics and zero extra pip dependencies.
-
-&lt;/div&gt;
 
 ---
 
@@ -50,32 +46,21 @@ The **Water Jug Problem** is formulated as a weighted **state-space search** tas
 
 When running `python main.py`, **Water Jug AI Studio** opens automatically in your browser with real-time shallow-water spring physics, tanker-truck animations, sound effects, and 4 switchable themes (`Ocean`, `Aurora`, `Emerald`, `Sunset`).
 
-&lt;div align=&quot;center&quot;&gt;
+### 1. Filling Jug 3 — `FULL 100%` & Hover Readout
 
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot; width=&quot;50%&quot;&gt;
-      &lt;strong&gt;1. Filling Jug 3 — &lt;code&gt;FULL 100%&lt;/code&gt; &amp;amp; Hover Readout&lt;/strong&gt;&lt;br /&gt;&lt;br /&gt;
-      &lt;img src=&quot;docs/Screenshot%202026-12-19%20083933.png&quot; alt=&quot;Filling Jug 3 to 100%&quot; width=&quot;100%&quot; /&gt;
-    &lt;/td&gt;
-    &lt;td align=&quot;center&quot; width=&quot;50%&quot;&gt;
-      &lt;strong&gt;2. Multi-Jug Transition View&lt;/strong&gt;&lt;br /&gt;&lt;br /&gt;
-      &lt;img src=&quot;docs/Screenshot%202026-12-19%20083957.png&quot; alt=&quot;Multi-Jug Transition&quot; width=&quot;100%&quot; /&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot; width=&quot;50%&quot;&gt;
-      &lt;strong&gt;3. Goal Reached Celebration (Emerald Glow &amp;amp; Rays)&lt;/strong&gt;&lt;br /&gt;&lt;br /&gt;
-      &lt;img src=&quot;docs/Screenshot%202026-12-19%20084007.png&quot; alt=&quot;Goal Reached Celebration&quot; width=&quot;100%&quot; /&gt;
-    &lt;/td&gt;
-    &lt;td align=&quot;center&quot; width=&quot;50%&quot;&gt;
-      &lt;strong&gt;4. Emptying a Jug (2-Jug Instance &lt;code&gt;5,3 → 4&lt;/code&gt;)&lt;/strong&gt;&lt;br /&gt;&lt;br /&gt;
-      &lt;img src=&quot;docs/Screenshot%202026-12-19%20084102.png&quot; alt=&quot;Emptying Jug 2&quot; width=&quot;100%&quot; /&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
 
-&lt;/div&gt;
+
+### 2. Multi-Jug Transition View
+
+
+
+### 3. Goal Reached Celebration (Emerald Glow & Rays)
+
+
+
+### 4. Emptying a Jug (2-Jug Instance `5,3 → 4`)
+
+
 
 ---
 
@@ -127,9 +112,7 @@ The benchmark suite in `compare.py` runs all 5 algorithms across **10 test insta
 - **2-jug:** `(4, 3) → 2`, `(5, 3) → 4`, `(7, 5) → 6`, `(8, 5) → 3`, `(9, 4) → 6`
 - **3-jug:** `(3, 5, 8) → 4`, `(4, 7, 10) → 5`, `(5, 8, 13) → 6`, `(6, 9, 11) → 7`, `(7, 11, 15) → 5`
 
-&lt;div align=&quot;center&quot;&gt;
-  &lt;img src=&quot;comparison_chart.png&quot; alt=&quot;BFS, DFS, IDS, UCS and A* comparison chart over 10 instances&quot; width=&quot;100%&quot; /&gt;
-&lt;/div&gt;
+
 
 ### Key Takeaways from the Chart
 
@@ -191,54 +174,15 @@ pip install matplotlib
 
 ## 👥 Team
 
-&lt;div align=&quot;center&quot;&gt;
-
-&lt;table&gt;
-  &lt;thead&gt;
-    &lt;tr&gt;
-      &lt;th align=&quot;center&quot;&gt;#&lt;/th&gt;
-      &lt;th align=&quot;left&quot;&gt;Full Name&lt;/th&gt;
-      &lt;th align=&quot;center&quot;&gt;Student ID&lt;/th&gt;
-    &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;strong&gt;1&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;Hossam Ahmed Abdullah Abubakr&lt;/td&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;code&gt;240100542&lt;/code&gt;&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;strong&gt;2&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;Abdelrahman Adel Abdelhamid&lt;/td&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;code&gt;240100484&lt;/code&gt;&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;strong&gt;3&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;Sayed Ammar Sayed&lt;/td&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;code&gt;240100489&lt;/code&gt;&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;strong&gt;4&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;Anas Ismail Hassan&lt;/td&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;code&gt;240100554&lt;/code&gt;&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;strong&gt;5&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;Abdelrahman Sultan Adly&lt;/td&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;code&gt;240100010&lt;/code&gt;&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;strong&gt;6&lt;/strong&gt;&lt;/td&gt;
-      &lt;td&gt;Mohamed Saeed Mohamed Ali&lt;/td&gt;
-      &lt;td align=&quot;center&quot;&gt;&lt;code&gt;240100247&lt;/code&gt;&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-
-&lt;/div&gt;
+| # | Full Name | Student ID |
+| :-: | :--- | :-: |
+| 1 | Hossam Ahmed Abdullah Abubakr | 240100542 |
+| 2 | Abdelrahman Adel Abdelhamid | 240100484 |
+| 3 | Sayed Ammar Sayed | 240100489 |
+| 4 | Anas Ismail Hassan | 240100554 |
+| 5 | Abdelrahman Sultan Adly | 240100010 |
+| 6 | Mohamed Saeed Mohamed Ali | 240100247 |
 
 ---
 
-&lt;div align=&quot;center&quot;&gt;
-  &lt;sub&gt;Built for Artificial Intelligence Coursework • Powered by Python&lt;/sub&gt;
-&lt;/div&gt;
+*Built for Artificial Intelligence Coursework • Powered by Python*
