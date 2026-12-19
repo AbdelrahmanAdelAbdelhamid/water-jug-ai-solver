@@ -2,11 +2,11 @@
 
 **State-Space Search Benchmark & Interactive Fluid-Physics Visualizer**
 
-[Python](https://www.google.com/search?q=https%3A%2F%2Fwww.python.org%2F)
-[](#search-algorithms)
-[](https://matplotlib.org/)
-[](#live-gui-screenshots)
-[](#project-architecture)
+[[https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white]](https://www.python.org/)
+[[https://img.shields.io/badge/Algorithms-BFS%20|%20DFS%20|%20IDS%20|%20UCS%20|%20A*-0ea5e9?style=for-the-badge]](#search-algorithms)
+[[https://img.shields.io/badge/Plots-Matplotlib-11557c?style=for-the-badge]](https://matplotlib.org/)
+[[https://img.shields.io/badge/GUI-Animated%20Web%20Studio-f59e0b?style=for-the-badge]](#live-gui-screenshots)
+[[https://img.shields.io/badge/Type-AI%20Course%20Project-10b981?style=for-the-badge]](#project-architecture)
 
 An end-to-end **Artificial Intelligence** solver for the classic **Water Jug Problem**, implementing **5 search algorithms from scratch** (`BFS`, `DFS`, `IDS`, `UCS`, `A*`), verifying **heuristic admissibility & consistency**, benchmarking performance across **10 test instances**, and visualizing every step in an **interactive animated web GUI** powered by real-time shallow-water physics and zero extra pip dependencies.
 
@@ -48,19 +48,19 @@ When running `python main.py`, **Water Jug AI Studio** opens automatically in yo
 
 ### 1. Filling Jug 3 — `FULL 100%` & Hover Readout
 
-
+[docs/Screenshot%202026-12-19%20083933.png]
 
 ### 2. Multi-Jug Transition View
 
-
+[docs/Screenshot%202026-12-19%20083957.png]
 
 ### 3. Goal Reached Celebration (Emerald Glow & Rays)
 
-
+[docs/Screenshot%202026-12-19%20084007.png]
 
 ### 4. Emptying a Jug (2-Jug Instance `5,3 → 4`)
 
-
+[docs/Screenshot%202026-12-19%20084102.png]
 
 ---
 
@@ -112,7 +112,7 @@ The benchmark suite in `compare.py` runs all 5 algorithms across **10 test insta
 - **2-jug:** `(4, 3) → 2`, `(5, 3) → 4`, `(7, 5) → 6`, `(8, 5) → 3`, `(9, 4) → 6`
 - **3-jug:** `(3, 5, 8) → 4`, `(4, 7, 10) → 5`, `(5, 8, 13) → 6`, `(6, 9, 11) → 7`, `(7, 11, 15) → 5`
 
-
+[comparison_chart.png]
 
 ### Key Takeaways from the Chart
 
@@ -154,7 +154,7 @@ water-jug-ai-solver/
 ### Installation
 
 ```bash
-git clone https://github.com/AbdelrahmanAdelAbdelhamid/water-jug-ai-solver.git
+git clone [https://github.com/AbdelrahmanAdelAbdelhamid/water-jug-ai-solver.git](https://github.com/AbdelrahmanAdelAbdelhamid/water-jug-ai-solver.git)
 cd water-jug-ai-solver
 pip install matplotlib
 ```
