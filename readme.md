@@ -1,4 +1,4 @@
-# 💧 Water Jug AI Solver
+﻿# 💧 Water Jug AI Solver
 
 **State-Space Search Benchmark & Interactive Fluid-Physics Visualizer**
 
